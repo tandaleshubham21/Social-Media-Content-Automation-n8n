@@ -3,6 +3,8 @@
 # 🤖 Annual Report → Social Content Automation
 **n8n · Google Gemini · Google Drive**
 
+**Portfolio owner & maintainer: [Shubham Tandale](https://github.com/tandaleshubham21)**
+
 ![n8n](https://img.shields.io/badge/n8n-Workflow%20Automation-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-Generative%20AI-4285F4?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Documentation%20only-8b949e?style=flat-square)
@@ -49,4 +51,4 @@ Never commit credentials or confidential documents. Use authorized source materi
 
 ---
 
-**Shubham Tandale** · [More analytics projects](https://github.com/tandaleshubham21)
+**Maintained by Shubham Tandale** · [More analytics projects](https://github.com/tandaleshubham21)
